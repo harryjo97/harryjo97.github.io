@@ -62,6 +62,15 @@ html {
     font-weight: bold;
 }
 
+.homepage .author__name {
+    font-size: clamp(17px, 1.25rem, 22px);
+}
+
+.homepage .author__bio p,
+.homepage .author__urls li {
+    font-size: clamp(14px, 0.9rem, 16px);
+}
+
 .publication-heading {
     display: flex;
     align-items: center;
