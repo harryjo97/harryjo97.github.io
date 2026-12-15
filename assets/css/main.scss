@@ -63,8 +63,14 @@ html {
 }
 
 .homepage .sidebar {
+    color: #000;
     opacity: 1;
     transition: none;
+}
+
+.homepage .sidebar a,
+.homepage .sidebar button {
+    color: inherit;
 }
 
 .homepage .author__name {
