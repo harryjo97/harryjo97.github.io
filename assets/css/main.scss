@@ -47,16 +47,19 @@ html {
 }
 
 .homepage a {
-    text-decoration: none;
+    color: #4b6bc3;
+    // The theme's hover rule includes an ID selector after Sass compilation.
+    text-decoration: none !important;
+}
+
+.homepage a:hover,
+.homepage a:focus-visible {
+    color: #1d4ed8;
 }
 
 .homepage-name {
     font-size: 27px;
     font-weight: bold;
-}
-
-.about-bio a {
-    color: #1d4ed8;
 }
 
 .publication-heading {
