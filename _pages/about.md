@@ -6,7 +6,7 @@ redirect_from:
   - /about/
   - /about.html
 layout: single
-classes: wide
+classes: [wide, homepage]
 ---
 <div class="homepage-name">Jaehyeong Jo</div>
 
