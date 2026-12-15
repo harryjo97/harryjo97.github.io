@@ -14,6 +14,8 @@ classes: [wide, homepage]
 
 Contact: harryjo97 [at] kaist.ac.kr
 
+I am on the **2027 job market** and actively seeking **full-time Research Scientist / Member of Technical Staff positions** in industry, preferably in the US, London, or South Korea.
+{: .job-market}
 
 ## About
 
