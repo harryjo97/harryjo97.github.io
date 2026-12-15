@@ -62,6 +62,11 @@ html {
     font-weight: bold;
 }
 
+.homepage .sidebar {
+    opacity: 1;
+    transition: none;
+}
+
 .homepage .author__name {
     font-size: clamp(17px, 1.25rem, 22px);
 }
