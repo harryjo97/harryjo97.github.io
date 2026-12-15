@@ -19,7 +19,7 @@ Contact: harryjo97 [at] kaist.ac.kr
 
 I am a postdoctoral researcher at [KAIST](https://www.kaist.ac.kr/en/), working with Prof. [Sung Ju Hwang](https://www.mlai-kaist.com/people) and his research group [MLAI lab](https://www.mlai-kaist.com/). I received my PhD in Artificial Intelligence at KAIST in 2026. Previously, I was a Research Intern at [Meta AI](https://ai.meta.com/research/).
 
-I am interested in [multimodal world modeling](#selected): learning representations that help an agent combine observations across modalities to predict how physical interactions would unfold under different actions. My research spans [world action models](https://harryjo97.github.io/dreamfree/), [video generation](https://agwmon.github.io/self-refine-video/), and [geometric diffusion models](https://arxiv.org/abs/2310.07216) for [language](https://arxiv.org/abs/2502.11564) and [molecules](https://arxiv.org/abs/2302.03596).
+I am interested in **[world models for embodied agents](#selected)**: learning multimodal representations that enable agents to anticipate physical interactions and guide their actions. My research spans **[world action models](https://harryjo97.github.io/dreamfree/)**, **[video generation](https://agwmon.github.io/self-refine-video/)**, **[multimodal representation learning](https://arxiv.org/abs/2603.16606)**, and **[geometric diffusion models](https://arxiv.org/abs/2310.07216)** for [language](https://arxiv.org/abs/2502.11564) and [molecules](https://arxiv.org/abs/2302.03596).
 
 
 <div class="publication-heading">
