@@ -50,7 +50,7 @@ I am interested in [multimodal world modeling](#selected): learning representati
 <span style="color:darkred">**Preprint**</span> 2026
 </div>
 
-<div markdown="1">
+<div class="selected-publication" markdown="1">
 <font size="4"><b>Omnilingual SONAR: Cross-Lingual and Cross-Modal Sentence Embeddings Bridging Massively Multilingual Text and Speech</b></font> [[paper]](https://arxiv.org/abs/2603.16606) <br>
 &#x200B;Omnilingual SONAR Team, João Maria Janeiro, Pere-Lluís Huguet Cabot, Ioannis Tsiamas, Yen Meng, Vivek Iyer, Guillem Ramírez, Loic Barrault, Belen Alastruey, Yu-An Chung, Marta R. Costa-Jussa, David Dale, Kevin Heffernan, <U>Jaehyeong Jo</U>, Artyom Kozhevnikov, Alexandre Mourachko, Christophe Ropers, Holger Schwenk, Paul-Ambroise Duquenne<br>
 <span style="color:darkred">**Technical report**</span> 2026
@@ -104,7 +104,7 @@ I am interested in [multimodal world modeling](#selected): learning representati
 <span style="color:darkred">**NeurIPS**</span> 2024
 </div>
 
-<div class="selected-publication" markdown="1">
+<div markdown="1">
 <font size="4"><b>Identity Decoupling for Multi-Subject Personalization of Text-to-Image Models</b></font> [[project page]](https://mudi-t2i.github.io/) [[paper]](https://arxiv.org/abs/2404.04243) [[code]](https://github.com/agwmon/MuDI) <br>
 &#x200B;Sangwon Jang\*, <U>Jaehyeong Jo</U>\*, Kimin Lee^, Sung Ju Hwang^ <br>
 <span style="color:darkred">**NeurIPS**</span> 2024
@@ -152,7 +152,7 @@ Xuezhi Xie, Jin Sub Lee, Dongki Kim, &#x200B;<U>Jaehyeong Jo</U>, Jisun Kim, Phi
 <span style="color:darkred">**ICML**</span> 2022
 </div>
 
-<div class="selected-publication" markdown="1">
+<div markdown="1">
 <font size="4"><b>Edge Representation Learning with Hypergraphs</b></font> [[paper]](https://arxiv.org/abs/2106.15845) [[code]](https://github.com/harryjo97/EHGNN) <br>
 &#x200B;<U>Jaehyeong Jo</U>\*, Jinheon Baek\*, Seul Lee\*, Dongki Kim, Minki Kang, Sung Ju Hwang <br>
 <span style="color:darkred">**NeurIPS**</span> 2021
