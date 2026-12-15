@@ -16,10 +16,10 @@ Contact: harryjo97 [at] kaist.ac.kr
 
 
 ## About
-I am a postdoctoral researcher at KAIST, working with Prof. [Sung Ju Hwang](http://www.sungjuhwang.com/) and his research group [MLAI lab](https://www.mlai-kaist.com/). I recieved my PhD in Artificial Intelligence at KAIST in 2026, advised by Prof. [Sung Ju Hwang](http://www.sungjuhwang.com/).
-Previously, I was a Research Intern at <b>Meta AI</b>.
 
-My research focuses on generative modeling and representation learning for understanding, predicting, and interacting with the physical world. I am interested in how models can learn the structure and dynamics of their environments to support reasoning, planning, and action. My background includes geometric approaches to diffusion models, with applications to language and scientific discovery.
+I am a postdoctoral researcher at [KAIST](https://www.kaist.ac.kr/en/), working with Prof. [Sung Ju Hwang](https://www.mlai-kaist.com/people) and his research group [MLAI lab](https://www.mlai-kaist.com/). I received my PhD in Artificial Intelligence at KAIST in 2026. Previously, I was a Research Intern at **[Meta AI](https://ai.meta.com/research/)**.
+
+I am interested in multimodal world modeling: learning representations that help an agent combine observations across modalities to predict how physical interactions would unfold under different actions. During my PhD, I studied how the geometry of data can guide the design of diffusion models, from modeling how atoms connect in a molecule to refining predictions over language tokens. I now study how video models represent motion and contact, both to generate realistic interactions and to help robots choose their next action.
 
 
 ## Publications
