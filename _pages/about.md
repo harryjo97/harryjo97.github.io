@@ -123,7 +123,7 @@ I am interested in [multimodal world modeling](#selected): learning representati
 </div>
 
 <div markdown="1">
-<font size="4"><b>DiffusionNAG: Task-guided Neural Architecture Generation with Diffusion Models</b></font> [[paper]](https://arxiv.org/abs/2305.16943) [[code]](https://github.com/CownowAn/DiffusionNAG) <br>
+<font size="4"><b>DiffusionNAG: Predictor-guided Neural Architecture Generation with Diffusion Models</b></font> [[paper]](https://arxiv.org/abs/2305.16943) [[code]](https://github.com/CownowAn/DiffusionNAG) <br>
 Sohyun An\*, Hayeon Lee\*, <U>Jaehyeong Jo</U>, Seanie Lee, Sung Ju Hwang <br>
 <span style="color:darkred">**ICLR**</span> 2024
 </div>
