@@ -18,9 +18,9 @@ Contact: harryjo97 [at] kaist.ac.kr
 ## About
 
 <div class="about-bio" markdown="1">
-I am a postdoctoral researcher at [KAIST](https://www.kaist.ac.kr/en/), working with Prof. [Sung Ju Hwang](https://www.mlai-kaist.com/people) and his research group [MLAI lab](https://www.mlai-kaist.com/). I received my PhD in Artificial Intelligence at KAIST in 2026. Previously, I was a Research Intern at [Meta AI](https://ai.meta.com/research/).
+I am a postdoctoral researcher at **KAIST**, working with Prof. **Sung Ju Hwang** and his research group **MLAI lab**. I received my PhD in AI at KAIST in 2026. Previously, I was a Research Intern at **Meta AI**.
 
-I am interested in [world models for embodied agents](#selected): learning multimodal representations that enable agents to anticipate physical interactions and guide their actions. My research spans [world action models](https://harryjo97.github.io/dreamfree/), [video generation](https://agwmon.github.io/self-refine-video/), [multimodal representation learning](https://arxiv.org/abs/2603.16606), and [geometric diffusion models](https://arxiv.org/abs/2310.07216) for [language](https://arxiv.org/abs/2502.11564) and [molecules](https://arxiv.org/abs/2302.03596).
+I am interested in **world models for embodied agents**: learning multimodal representations that enable agents to anticipate physical interactions and guide their actions. My research spans [world action models](https://harryjo97.github.io/dreamfree/), [video generation](https://agwmon.github.io/self-refine-video/), [multimodal representation learning](https://arxiv.org/abs/2603.16606), and [geometric diffusion models](https://arxiv.org/abs/2310.07216) for [language](https://arxiv.org/abs/2502.11564) and [molecules](https://arxiv.org/abs/2302.03596).
 </div>
 
 <div class="publication-heading">
