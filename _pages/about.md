@@ -8,7 +8,7 @@ redirect_from:
 layout: single
 classes: wide
 ---
-<font size="5"><b>Jaehyeong Jo</b></font>
+<div class="homepage-name">Jaehyeong Jo</div>
 
 [[Google Scholar](https://scholar.google.com/citations?user=sB2n9ncAAAAJ&hl=ko&oi=ao)] [[CV (Curriculum Vitae)](https://drive.google.com/file/d/1vFng6i3KV-WlSxZPBgkhrqZ4vGX4YZZS/view?usp=drive_link)] <br>
 
@@ -17,10 +17,11 @@ Contact: harryjo97 [at] kaist.ac.kr
 
 ## About
 
+<div class="about-bio" markdown="1">
 I am a postdoctoral researcher at [KAIST](https://www.kaist.ac.kr/en/), working with Prof. [Sung Ju Hwang](https://www.mlai-kaist.com/people) and his research group [MLAI lab](https://www.mlai-kaist.com/). I received my PhD in Artificial Intelligence at KAIST in 2026. Previously, I was a Research Intern at [Meta AI](https://ai.meta.com/research/).
 
 I am interested in [world models for embodied agents](#selected): learning multimodal representations that enable agents to anticipate physical interactions and guide their actions. My research spans [world action models](https://harryjo97.github.io/dreamfree/), [video generation](https://agwmon.github.io/self-refine-video/), [multimodal representation learning](https://arxiv.org/abs/2603.16606), and [geometric diffusion models](https://arxiv.org/abs/2310.07216) for [language](https://arxiv.org/abs/2502.11564) and [molecules](https://arxiv.org/abs/2302.03596).
-
+</div>
 
 <div class="publication-heading">
   <h2 id="publications">Publications</h2>
